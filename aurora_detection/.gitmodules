@@ -1,0 +1,9 @@
+[submodule "foundationpose"]
+	path = foundationpose
+	url = git@gitlab.corenetic.ai:perception/6dpose/foundationpose.git
+[submodule "bioexp_detection"]
+	path = bioexp_detection
+	url = git@gitlab.corenetic.ai:robot/percpetion/bioexp_detection.git
+[submodule "apriltag"]
+	path = apriltag
+	url = git@gitlab.corenetic.ai:learning/aurora/apriltag.git

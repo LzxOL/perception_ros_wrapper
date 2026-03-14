@@ -1,0 +1,40 @@
+det_method: "yolo" ## ["yolo", "groundingdino", "florence2"]
+
+yolo:
+  # path relative to bioexp_detection root directory
+  # model_path: "models/bio_det_3.5.pt" ## for aurora
+  # model_path: "models/titan_det_3.1.pt" ## for titan
+  model_path: "models/lyra_det_2.0.2.pt" ## for lyra
+  iou: 0.6
+  imgsz: 640
+  conf: 0.5
+  half: false
+
+groundingdino:
+  model_type: "swint" ## ["swint", "swintb"]
+  box_threshold: 0.35
+  text_threshold: 0.25
+
+florence2:
+  model_path: "models/florence2" ## prefered to use local model path, or ["microsoft/Florence-2-large", "microsoft/Florence-2-base"] from huggingface
+  max_new_tokens: 1024
+  early_stopping: false
+  do_sample: false
+  num_beams: 3
+
+seg_method: "sam2" ## ["sam2", "nanosam"]
+tracking_method: "sam2" ## ["botsort", "bytetrack", "sam2"]
+
+sam2:
+  model_type: "large" ## ["tiny", "small", "base", "large"]
+  tracking_prompt: "box" ## ["box", "mask"]
+
+nanosam:
+  image_encoder_path: "models/resnet18_image_encoder_fp16.engine"
+  mask_decoder_path: "models/mobile_sam_mask_decoder_fp16.engine"
+  max_batch_size: 16
+  image_encoder_size: 1024
+  orig_image_encoder_size: 1024
+
+botsort_tracker_config_path: "config/botsort.yaml"
+bytetrack_tracker_config_path: "config/bytetrack.yaml"

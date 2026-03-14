@@ -1,0 +1,14 @@
+pose:
+  register_refine_iter: 2
+  track_refine_iter: 2
+  validate_pose_iou_thresholds:
+    # centrifuge_tube_rack: 0.3
+    # pipette: 0.3
+    default: 0.1
+  dot_product_threshold_with_desired_direction: 
+    pipette_shaft: 0.3
+    default: 0.0
+  needs_depth_based_rgb_preprocess: ["pipette", "pipette_stand", "50ml_centrifuge_tube_no_cap", "cup", "spoon_head"]
+  depth_based_rgb_preprocess_valid_depth_range:
+    min: 0.1
+    max: 0.65

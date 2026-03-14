@@ -1,0 +1,49 @@
+head_eye:
+  enabled: true
+  intrinsic_file: "mt0212_head_eye_intrinsic_result_20251229115118.json"
+  is_save_data: false # Set true if you want to save the rgb and depth images
+  rgb_topic: "/camera_head_front/color/video"
+  depth_topic: "/camera_head_front/depth/stream"
+  use_rgb_depth_compressed_callback: false # Whether to use compressed rgb&depth image callback or not, if true, rgb_topic&depth_topic should be compressed image topic, depth compressed is not supported yet because decompression issues
+
+  enable_ir: true # Whether to enable the Stereo/IR camera or not, if true, the ir_intrinsic_file should provide the ir intrinsic parameters and the left/right ir_topic should be set
+  ir_intrinsic_file: "mt0212_head_eye_left_ir_intrinsic_result_20251229115120.json"
+  ir_to_rgb_file: "mt0212_head_eye_ir_to_rgb_20251229115122.json"
+  left_ir_topic: "/camera_head_front/left_ir/video"
+  right_ir_topic: "/camera_head_front/right_ir/video"
+
+  use_ir_compressed_callback: false # Whether to use compressed ir image callback or not,if true, ir_topic should be compressed image topic
+
+left_hand_eye:
+  enabled: true
+  intrinsic_file: "mt0212_left_hand_eye_intrinsic_result_20251229115119.json"
+  is_save_data: false
+  rgb_topic: "/left/color/video"
+  depth_topic: "/left/depth/stream"
+  use_rgb_depth_compressed_callback: false # Whether to use compressed rgb&depth image callback or not, if true, rgb_topic&depth_topic should be compressed image topic, depth compressed is not supported yet because decompression issues
+
+  enable_ir: true # Whether to enable the Stereo/IR camera or not, if true, the ir_intrinsic_file should provide the ir intrinsic parameters and the left/right ir_topic should be set
+  ir_intrinsic_file: "mt0212_left_hand_eye_left_ir_intrinsic_result_20251229115120.json"
+  ir_to_rgb_file: "mt0212_left_hand_eye_ir_to_rgb_20251229115124.json"
+  left_ir_topic: "/left/left_ir/video"
+  right_ir_topic: "/left/right_ir/video"
+
+  use_ir_compressed_callback: false  # Whether to use compressed ir image callback or not,if true, ir_topic should be compressed image topic
+
+right_hand_eye:
+  enabled: true
+  intrinsic_file: "mt0212_right_hand_eye_intrinsic_result_20251229115119.json"
+  is_save_data: false
+  rgb_topic: "/right/color/video"
+  depth_topic: "/right/depth/stream"
+  use_rgb_depth_compressed_callback: false # Whether to use compressed rgb&depth image callback or not, if true, rgb_topic&depth_topic should be compressed image topic, depth compressed is not supported yet because decompression issues
+
+  enable_ir: true # Whether to enable the Stereo/IR camera or not, if true, the ir_intrinsic_file should provide the ir intrinsic parameters and the left/right ir_topic should be set
+  ir_intrinsic_file: "mt0212_right_hand_eye_left_ir_intrinsic_result_20251229115120.json"
+  ir_to_rgb_file: "mt0212_right_hand_eye_ir_to_rgb_20251229115126.json"
+  left_ir_topic: "/right/left_ir/video"
+  right_ir_topic: "/right/right_ir/video"
+
+  use_ir_compressed_callback: false # Whether to use compressed ir image callback or not,if true, ir_topic should be compressed image topic
+
+

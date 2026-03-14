@@ -1,0 +1,13 @@
+mask_erotion_kernel: 3
+mask_dilation_kernel: 5
+
+fillhole_radius: 2
+fillhole_max_radius: 3
+fillhole_min_valid_neighbors: 5
+fillhole_depth_diff_thresh: 0.003
+
+erode_depth_diff_thresh: 0.001
+erode_radius: 2
+
+bilateral_radius: 5
+bilateral_depth_diff_thresh: 0.01

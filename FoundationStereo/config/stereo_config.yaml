@@ -1,0 +1,34 @@
+# FoundationStereo Inference Configuration
+# Model configuration will be loaded automatically from the model's cfg.yaml file
+
+# Model checkpoint path (relative to project root)
+ckpt_dir: "weights/vit_l/model_val16.engine"
+
+# Inference settings
+height: 480                  # inference height (divisible by 32)
+width: 640                   # inference width (divisible by 32)
+valid_iters: 32              # Number of inference iterations
+hiera: false                 # Use hierarchical inference
+baseline: 0.05               # Baseline in meters
+
+# Point cloud settings
+z_near: 0.15                 # Minimum depth for point cloud/depth filtering (meters)
+z_far: 10.0                 # Maximum depth for point cloud/depth filtering (meters)
+denoise_cloud: false        # Apply denoising to point clouds
+denoise_nb_points: 30       # Number of points for denoising
+denoise_radius: 0.03        # Radius for denoising
+
+# Post-processing settings
+remove_invisible: false      # Remove pixels not visible in right image
+
+# TensorRT settings
+validate_trt_engine: true    # Validate TensorRT engine on initialization
+
+# Third camera transformation settings
+post_process_depth: false       # Apply post-processing to reduce artifacts
+use_gpu: false                  # Use GPU-accelerated transformation
+upsample_factor: 1.0            # Upsample factor for depth transformation
+
+# Output settings
+min_depth: 0.15            # Minimum depth for visualization only (meters)
+max_depth: 5.0              # Maximum depth for visualization only (meters)

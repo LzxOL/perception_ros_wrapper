@@ -1,0 +1,30 @@
+{
+  "symmetries_continuous": [],
+  "symmetries_discrete": [
+    [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "desired_direction": {
+    "z_axis": [
+      0,
+      0,
+      1
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  # object name(class names from 2d detector): relative path to the 3D model
+  
+  # titan
+  # "syringe": "cad_models/syringe_1ml",
+  # "rat": "cad_models/brown_mouse",
+  # "plate": "cad_models/microplate_384well_black_lt",
+  # "storage_area": "cad_models/reagent_tube_rack",
+  
+  # lyra
+  "50ml_centrifuge_tube": "cad_models/50ml_centrifuge_tube",
+  "50ml_centrifuge_tube_no_cap": "cad_models/50ml_centrifuge_tube_no_cap",
+  "centrifuge_tube_rack": "cad_models/centrifuge_tube_rack",
+  "centrifuge_tube_cap_blue": "cad_models/centrifuge_tube_cap",
+  "centrifuge_tube_cap_green": "cad_models/centrifuge_tube_cap",
+  "pipette": "cad_models/pipette_with_tip",
+  "pipette_stand": "cad_models/pipette_stand",
+  "pipette_shaft": "cad_models/pipette_shaft",
+  "reagent_bottle": "cad_models/reagent_bottle",
+  "spoon": "cad_models/spoon",
+  "spoon_head": "cad_models/spoon_head",
+  "waste_box": "cad_models/waste_box",
+  "cup": "cad_models/cup",
+  
+  #amber
+  "plastic_microplate": "cad_models/plastic_microplate",
+  "sample_tube": "cad_models/sample_tube",
+  "sample_tube_stand": "cad_models/sample_tube_stand",
+  "sample_tube_lid": "cad_models/sample_tube_lid",
+  "mixbar_stand": "cad_models/mixbar_stand",
+  "mixbar": "cad_models/mixbar",
+}

@@ -1,0 +1,6 @@
+[submodule "aurora_detection"]
+	path = aurora_detection
+	url = git@gitlab.corenetic.ai:learning/aurora/aurora_detection.git
+[submodule "FoundationStereo"]
+	path = FoundationStereo
+	url = git@gitlab.corenetic.ai:learning/aurora/FoundationStereo.git
